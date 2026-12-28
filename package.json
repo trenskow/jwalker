@@ -39,6 +39,6 @@
 		"globals": "^17.15.1"
 	},
 	"dependencies": {
-		"@trenskow/arguments-parser": "^0.3.182"
+		"@trenskow/arguments-parser": "^0.3.184"
 	}
 }
